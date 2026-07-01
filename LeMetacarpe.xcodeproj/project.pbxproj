@@ -1,0 +1,409 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0E586F9BA1F798C0BEF4905E /* MonitorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6895F3A351B5D54842D53D05 /* MonitorView.swift */; };
+		48EF52E2FBA3678BB8AD17B5 /* MIDIMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86837B9DD94009451A28657A /* MIDIMessage.swift */; };
+		5FF8DC35B93D15571BAA38DE /* PresetEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10973287554BD97469650592 /* PresetEditorView.swift */; };
+		61CEC142AD00461F67C0924B /* ExpressionRig.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5F8CCE46E6B2A23BBAA1002 /* ExpressionRig.swift */; };
+		6556273F6F35716FECC09DA0 /* ForceReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4608610229279A3B5DEF9950 /* ForceReader.swift */; };
+		66A6B01A9C8BD0898ECC4D49 /* MIDIEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECFEA3579CC5A2FF649AAC9B /* MIDIEngine.swift */; };
+		73CA35D01063620B629CC1CF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 53071C9BFA536D53D0AF0870 /* Assets.xcassets */; };
+		83D44AF195F2B168C3D1A6DD /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3478170EDFEA5128D474D7A /* Theme.swift */; };
+		89424FCBDDC69C4CFCD5C2D6 /* LeMetacarpeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CA63B08D0BEF5C4926AA797 /* LeMetacarpeApp.swift */; };
+		89FEA941A6789BBD555ED0D0 /* PresetListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC15B608C1703BCB0000CB83 /* PresetListView.swift */; };
+		9424786BBB30C03D34AC290C /* BluetoothMIDIPairing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58F750F7114ACA321186BE41 /* BluetoothMIDIPairing.swift */; };
+		B44432B5722063F8F2B513AC /* ControlModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFD9D7E02E5B1AE335A6F457 /* ControlModels.swift */; };
+		BE84BCA8A297CA8250EE0D5F /* SurfaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FE29D1EA7CF5EDCFAACCE46 /* SurfaceView.swift */; };
+		C02BCE267379E10B1F24ECC7 /* Controls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BFA6F818926B9E339445C31 /* Controls.swift */; };
+		E82512CC6C43337247D54F79 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E17650B8C116A60CFB929D6E /* RootView.swift */; };
+		EB7A3BD5616014018FA2901A /* MotionProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = D368095E489AA7BB8396E2C7 /* MotionProvider.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0FE29D1EA7CF5EDCFAACCE46 /* SurfaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SurfaceView.swift; sourceTree = "<group>"; };
+		10973287554BD97469650592 /* PresetEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetEditorView.swift; sourceTree = "<group>"; };
+		1887DEF281C347CB90271946 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		2BFA6F818926B9E339445C31 /* Controls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Controls.swift; sourceTree = "<group>"; };
+		4608610229279A3B5DEF9950 /* ForceReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForceReader.swift; sourceTree = "<group>"; };
+		4CA63B08D0BEF5C4926AA797 /* LeMetacarpeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeMetacarpeApp.swift; sourceTree = "<group>"; };
+		53071C9BFA536D53D0AF0870 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		58F750F7114ACA321186BE41 /* BluetoothMIDIPairing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothMIDIPairing.swift; sourceTree = "<group>"; };
+		6895F3A351B5D54842D53D05 /* MonitorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitorView.swift; sourceTree = "<group>"; };
+		86837B9DD94009451A28657A /* MIDIMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDIMessage.swift; sourceTree = "<group>"; };
+		BFD9D7E02E5B1AE335A6F457 /* ControlModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlModels.swift; sourceTree = "<group>"; };
+		CC15B608C1703BCB0000CB83 /* PresetListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetListView.swift; sourceTree = "<group>"; };
+		D368095E489AA7BB8396E2C7 /* MotionProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionProvider.swift; sourceTree = "<group>"; };
+		E17650B8C116A60CFB929D6E /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		E2C7CFF0527A8BF8AF391152 /* LeMetacarpe.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LeMetacarpe.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		ECFEA3579CC5A2FF649AAC9B /* MIDIEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDIEngine.swift; sourceTree = "<group>"; };
+		F3478170EDFEA5128D474D7A /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		F5F8CCE46E6B2A23BBAA1002 /* ExpressionRig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpressionRig.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		83DBF358BB091FAC6991EB41 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				86837B9DD94009451A28657A /* MIDIMessage.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		8E4547B69F0A460E604036F2 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				BFD9D7E02E5B1AE335A6F457 /* ControlModels.swift */,
+				F5F8CCE46E6B2A23BBAA1002 /* ExpressionRig.swift */,
+				ECFEA3579CC5A2FF649AAC9B /* MIDIEngine.swift */,
+				D368095E489AA7BB8396E2C7 /* MotionProvider.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		97001EAD52A091D31B8A5865 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				53071C9BFA536D53D0AF0870 /* Assets.xcassets */,
+				1887DEF281C347CB90271946 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		9C2D0E76B671912CA2330C7F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E2C7CFF0527A8BF8AF391152 /* LeMetacarpe.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AC403C679894D921A2976D5E /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				58F750F7114ACA321186BE41 /* BluetoothMIDIPairing.swift */,
+				2BFA6F818926B9E339445C31 /* Controls.swift */,
+				4608610229279A3B5DEF9950 /* ForceReader.swift */,
+				6895F3A351B5D54842D53D05 /* MonitorView.swift */,
+				10973287554BD97469650592 /* PresetEditorView.swift */,
+				CC15B608C1703BCB0000CB83 /* PresetListView.swift */,
+				E17650B8C116A60CFB929D6E /* RootView.swift */,
+				0FE29D1EA7CF5EDCFAACCE46 /* SurfaceView.swift */,
+				F3478170EDFEA5128D474D7A /* Theme.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		C306E70C122844055305D194 = {
+			isa = PBXGroup;
+			children = (
+				DEF3C06D5433900C67C015FC /* App */,
+				83DBF358BB091FAC6991EB41 /* Shared */,
+				9C2D0E76B671912CA2330C7F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DEF3C06D5433900C67C015FC /* App */ = {
+			isa = PBXGroup;
+			children = (
+				8E4547B69F0A460E604036F2 /* Model */,
+				97001EAD52A091D31B8A5865 /* Resources */,
+				AC403C679894D921A2976D5E /* UI */,
+				4CA63B08D0BEF5C4926AA797 /* LeMetacarpeApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		39B53739D1FA6E1494B9F723 /* LeMetacarpe */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 804FF55D662982A3757C2819 /* Build configuration list for PBXNativeTarget "LeMetacarpe" */;
+			buildPhases = (
+				D473C9A157338489E1F97EFC /* Sources */,
+				F723437AA9E85AEB646E1E7A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LeMetacarpe;
+			packageProductDependencies = (
+			);
+			productName = LeMetacarpe;
+			productReference = E2C7CFF0527A8BF8AF391152 /* LeMetacarpe.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D8DDB9CA6E1B8862D16F8123 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					39B53739D1FA6E1494B9F723 = {
+						DevelopmentTeam = 9WZ66DZ69J;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 03AF28DF454A03DB6E853757 /* Build configuration list for PBXProject "LeMetacarpe" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = C306E70C122844055305D194;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9C2D0E76B671912CA2330C7F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				39B53739D1FA6E1494B9F723 /* LeMetacarpe */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F723437AA9E85AEB646E1E7A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				73CA35D01063620B629CC1CF /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D473C9A157338489E1F97EFC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9424786BBB30C03D34AC290C /* BluetoothMIDIPairing.swift in Sources */,
+				B44432B5722063F8F2B513AC /* ControlModels.swift in Sources */,
+				C02BCE267379E10B1F24ECC7 /* Controls.swift in Sources */,
+				61CEC142AD00461F67C0924B /* ExpressionRig.swift in Sources */,
+				6556273F6F35716FECC09DA0 /* ForceReader.swift in Sources */,
+				89424FCBDDC69C4CFCD5C2D6 /* LeMetacarpeApp.swift in Sources */,
+				66A6B01A9C8BD0898ECC4D49 /* MIDIEngine.swift in Sources */,
+				48EF52E2FBA3678BB8AD17B5 /* MIDIMessage.swift in Sources */,
+				0E586F9BA1F798C0BEF4905E /* MonitorView.swift in Sources */,
+				EB7A3BD5616014018FA2901A /* MotionProvider.swift in Sources */,
+				5FF8DC35B93D15571BAA38DE /* PresetEditorView.swift in Sources */,
+				89FEA941A6789BBD555ED0D0 /* PresetListView.swift in Sources */,
+				E82512CC6C43337247D54F79 /* RootView.swift in Sources */,
+				BE84BCA8A297CA8250EE0D5F /* SurfaceView.swift in Sources */,
+				83D44AF195F2B168C3D1A6DD /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		20441DD5FB9DFECBC5CBD6E8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 9WZ66DZ69J;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.10;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		288EA2986A5217B52A9769D4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/Resources/LeMetacarpe.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Le Métacarpe";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jac.LeMetacarpe;
+				PRODUCT_NAME = LeMetacarpe;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		42211ED53428DB988B8B321E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 9WZ66DZ69J;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.10;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		7C9C9AF353A3DDE22077E524 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/Resources/LeMetacarpe.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Le Métacarpe";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jac.LeMetacarpe;
+				PRODUCT_NAME = LeMetacarpe;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		03AF28DF454A03DB6E853757 /* Build configuration list for PBXProject "LeMetacarpe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				20441DD5FB9DFECBC5CBD6E8 /* Debug */,
+				42211ED53428DB988B8B321E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		804FF55D662982A3757C2819 /* Build configuration list for PBXNativeTarget "LeMetacarpe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7C9C9AF353A3DDE22077E524 /* Debug */,
+				288EA2986A5217B52A9769D4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D8DDB9CA6E1B8862D16F8123 /* Project object */;
+}

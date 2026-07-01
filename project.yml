@@ -1,0 +1,93 @@
+name: LeMetacarpe
+options:
+  bundleIdPrefix: com.jac
+  deploymentTarget:
+    iOS: "26.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+  generateEmptyDirectories: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.10"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    # Jac's personal Apple ID team. A stable team identifier keeps the code
+    # signature steady across rebuilds so a paired Bluetooth-MIDI peripheral and
+    # the on-device SwiftData store provision against one consistent identity.
+    DEVELOPMENT_TEAM: 9WZ66DZ69J
+    CODE_SIGN_STYLE: Automatic
+    DEAD_CODE_STRIPPING: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+    TARGETED_DEVICE_FAMILY: "1,2"
+    IPHONEOS_DEPLOYMENT_TARGET: "26.0"
+
+targets:
+  # ----------------------------------------------------------------------------
+  # iOS app — the phone as a MIDI expression controller. An instrument with no
+  # keys: tilt, touch pressure and an XY pad become MIDI CC, sent out over
+  # Network MIDI or Bluetooth MIDI into a Mac DAW. Owns the SwiftData preset store.
+  # ----------------------------------------------------------------------------
+  LeMetacarpe:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: App
+        excludes:
+          - "Resources/LeMetacarpe.entitlements"
+    resources:
+      - path: App/Resources/Assets.xcassets
+    entitlements:
+      path: App/Resources/LeMetacarpe.entitlements
+      properties:
+        # The controller advertises itself as an RTP-MIDI (AppleMIDI) session on
+        # the local network so a Mac can discover and connect to it.
+        com.apple.developer.networking.multicast: true
+    info:
+      path: App/Resources/Info.plist
+      properties:
+        CFBundleDisplayName: Le Métacarpe
+        CFBundleName: Le Métacarpe
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        NSHumanReadableCopyright: "© 2026 Jacques Gautreau"
+        # CoreMotion device attitude (tilt/roll/pitch) drives an assignable CC.
+        NSMotionUsageDescription: "Le Métacarpe lit l'inclinaison de ton appareil pour la transformer en contrôleur MIDI (CC). Rien ne quitte l'appareil."
+        # Bluetooth LE MIDI pairing via CABTMIDICentralViewController.
+        NSBluetoothAlwaysUsageDescription: "Le Métacarpe se jumelle à ton interface ou synthé MIDI Bluetooth pour lui envoyer tes gestes en direct."
+        NSBluetoothPeripheralUsageDescription: "Le Métacarpe se connecte à des périphériques MIDI Bluetooth pour envoyer tes contrôleurs d'expression."
+        # Network MIDI (RTP-MIDI / AppleMIDI) reaches a Mac over the local network.
+        NSLocalNetworkUsageDescription: "Le Métacarpe se rend visible comme session MIDI réseau pour que ton Mac le trouve dans Configuration audio et MIDI."
+        NSBonjourServices:
+          - _apple-midi._udp
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        # A performance surface is happiest in landscape, but portrait works too.
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.jac.LeMetacarpe
+        PRODUCT_NAME: LeMetacarpe
+        INFOPLIST_KEY_CFBundleDisplayName: Le Métacarpe
+
+# Explicit shared scheme so the app is always buildable from the CLI and Xcode
+# regardless of Xcode's auto-scheme management.
+schemes:
+  LeMetacarpe:
+    build:
+      targets:
+        LeMetacarpe: all
+    run:
+      config: Debug
+    archive:
+      config: Release
